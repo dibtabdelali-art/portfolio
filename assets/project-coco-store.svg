@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Coco Store preview</title>
+  <desc id="desc">A premium e-commerce website mockup with a browser frame and product layout.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f1b33" />
+      <stop offset="100%" stop-color="#07111f" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7fd1ff" />
+      <stop offset="100%" stop-color="#85e0bd" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" rx="42" fill="url(#bg)" />
+  <rect x="90" y="84" width="1420" height="932" rx="34" fill="#0b1324" stroke="rgba(255,255,255,0.09)" />
+  <rect x="90" y="84" width="1420" height="88" rx="34" fill="#101c31" />
+  <circle cx="150" cy="128" r="10" fill="#ff6b6b" />
+  <circle cx="182" cy="128" r="10" fill="#ffd166" />
+  <circle cx="214" cy="128" r="10" fill="#7fd1ff" />
+  <rect x="150" y="220" width="620" height="38" rx="19" fill="#223150" />
+  <rect x="150" y="280" width="450" height="16" rx="8" fill="#6f87ad" opacity="0.8" />
+  <rect x="150" y="328" width="228" height="62" rx="31" fill="url(#accent)" />
+  <rect x="392" y="328" width="176" height="62" rx="31" fill="#1c2942" />
+  <rect x="150" y="438" width="332" height="220" rx="28" fill="#132036" />
+  <rect x="514" y="438" width="332" height="220" rx="28" fill="#132036" />
+  <rect x="878" y="438" width="332" height="220" rx="28" fill="#132036" />
+  <rect x="1242" y="438" width="142" height="220" rx="28" fill="#132036" />
+  <rect x="150" y="704" width="1234" height="182" rx="28" fill="#111b2f" stroke="rgba(255,255,255,0.06)" />
+  <rect x="186" y="740" width="150" height="28" rx="14" fill="#7fd1ff" opacity="0.88" />
+  <rect x="186" y="790" width="940" height="14" rx="7" fill="#6f87ad" opacity="0.7" />
+  <rect x="186" y="822" width="820" height="14" rx="7" fill="#6f87ad" opacity="0.55" />
+  <text x="150" y="975" fill="#ecf2ff" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="700">Coco Store</text>
+  <text x="150" y="1020" fill="#9db0cf" font-family="Manrope, Arial, sans-serif" font-size="24">WordPress + WooCommerce e-commerce concept</text>
+</svg>

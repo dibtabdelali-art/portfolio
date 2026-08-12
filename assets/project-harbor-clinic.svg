@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Harbor Clinic preview</title>
+  <desc id="desc">A polished service website mockup with a trustworthy layout.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0c1728" />
+      <stop offset="100%" stop-color="#07111f" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" rx="42" fill="url(#bg)" />
+  <rect x="110" y="90" width="1380" height="920" rx="32" fill="#0b1324" stroke="rgba(255,255,255,0.08)" />
+  <rect x="110" y="90" width="1380" height="94" rx="32" fill="#101c31" />
+  <rect x="168" y="252" width="552" height="24" rx="12" fill="#85e0bd" opacity="0.92" />
+  <rect x="168" y="302" width="618" height="18" rx="9" fill="#6f87ad" opacity="0.72" />
+  <rect x="168" y="364" width="220" height="56" rx="28" fill="#7fd1ff" />
+  <rect x="168" y="492" width="406" height="250" rx="28" fill="#132036" />
+  <rect x="610" y="492" width="406" height="250" rx="28" fill="#132036" />
+  <rect x="1052" y="492" width="276" height="250" rx="28" fill="#132036" />
+  <rect x="168" y="788" width="1160" height="104" rx="26" fill="#111b2f" />
+  <text x="168" y="975" fill="#ecf2ff" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="700">Harbor Clinic</text>
+  <text x="168" y="1020" fill="#9db0cf" font-family="Manrope, Arial, sans-serif" font-size="24">Professional service website concept</text>
+</svg>

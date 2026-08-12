@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" role="img" aria-labelledby="title desc">
+  <title id="title">Professional portrait illustration</title>
+  <desc id="desc">A polished abstract avatar for Abdelali with a premium gradient background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f1b33" />
+      <stop offset="55%" stop-color="#0a1325" />
+      <stop offset="100%" stop-color="#07111f" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7fd1ff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#85e0bd" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f3d5bf" />
+      <stop offset="100%" stop-color="#c99372" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="940" rx="48" fill="url(#bg)" />
+  <circle cx="640" cy="150" r="160" fill="url(#glow)" opacity="0.24" />
+  <circle cx="160" cy="820" r="210" fill="#85e0bd" opacity="0.12" />
+  <rect x="112" y="108" width="576" height="724" rx="42" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <path d="M216 734c36-144 94-224 184-224s148 80 184 224" fill="#101a31" />
+  <circle cx="400" cy="320" r="128" fill="url(#skin)" />
+  <path d="M300 320c26-92 70-138 128-138s102 46 128 138c-26-18-50-28-78-28H378c-28 0-52 10-78 28Z" fill="#1f2b46" />
+  <path d="M318 304c8-38 18-64 30-76 14-14 34-22 52-22s38 8 52 22c12 12 22 38 30 76-28-14-56-20-82-20s-54 6-82 20Z" fill="#0f172b" opacity="0.88" />
+  <circle cx="350" cy="328" r="13" fill="#07111f" />
+  <circle cx="450" cy="328" r="13" fill="#07111f" />
+  <path d="M366 378c20 18 48 18 68 0" fill="none" stroke="#5c3d31" stroke-width="10" stroke-linecap="round" />
+  <path d="M318 442c28 20 60 30 82 30s54-10 82-30" fill="#1b2640" opacity="0.9" />
+  <path d="M286 504c30-22 74-34 114-34s84 12 114 34" fill="#223150" opacity="0.8" />
+  <rect x="260" y="552" width="280" height="128" rx="64" fill="#1a2540" />
+  <path d="M314 566h172c30 0 54 24 54 54v32H260v-32c0-30 24-54 54-54Z" fill="#263655" />
+  <path d="M245 804c20-62 60-92 119-92h72c59 0 99 30 119 92" fill="#121d34" />
+  <rect x="184" y="866" width="432" height="22" rx="11" fill="#0c1628" opacity="0.9" />
+</svg>

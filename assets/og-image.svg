@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ABDELALI portfolio preview</title>
+  <desc id="desc">Social preview image for the portfolio website.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f" />
+      <stop offset="100%" stop-color="#0f1b33" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7fd1ff" />
+      <stop offset="100%" stop-color="#85e0bd" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="980" cy="140" r="190" fill="url(#accent)" opacity="0.2" />
+  <circle cx="220" cy="500" r="220" fill="#85e0bd" opacity="0.1" />
+  <rect x="70" y="70" width="1060" height="490" rx="36" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <text x="110" y="220" fill="#ecf2ff" font-family="Fraunces, Georgia, serif" font-size="70" font-weight="700">ABDELALI</text>
+  <text x="110" y="290" fill="#bfe5ff" font-family="Manrope, Arial, sans-serif" font-size="34" font-weight="700">WordPress Developer & Web Designer</text>
+  <text x="110" y="362" fill="#c6d3e8" font-family="Manrope, Arial, sans-serif" font-size="26">Freelance WordPress developer creating modern, responsive and high-performance websites.</text>
+  <rect x="110" y="422" width="220" height="64" rx="32" fill="url(#accent)" />
+  <text x="142" y="463" fill="#04111d" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700">View Portfolio</text>
+  <rect x="880" y="430" width="180" height="128" rx="30" fill="#132036" />
+  <rect x="700" y="390" width="150" height="168" rx="30" fill="#132036" />
+</svg>

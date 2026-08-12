@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Summit Launch preview</title>
+  <desc id="desc">A focused landing page mockup with a strong call to action.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f1b33" />
+      <stop offset="100%" stop-color="#07111f" />
+    </linearGradient>
+    <linearGradient id="cta" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7fd1ff" />
+      <stop offset="100%" stop-color="#85e0bd" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" rx="42" fill="url(#bg)" />
+  <rect x="130" y="96" width="1340" height="908" rx="30" fill="#0b1324" stroke="rgba(255,255,255,0.08)" />
+  <rect x="130" y="96" width="1340" height="94" rx="30" fill="#101c31" />
+  <rect x="170" y="274" width="610" height="28" rx="14" fill="#7fd1ff" opacity="0.92" />
+  <rect x="170" y="326" width="680" height="20" rx="10" fill="#6f87ad" opacity="0.76" />
+  <rect x="170" y="392" width="218" height="62" rx="31" fill="url(#cta)" />
+  <rect x="170" y="500" width="1180" height="236" rx="30" fill="#132036" />
+  <rect x="204" y="544" width="320" height="18" rx="9" fill="#ecf2ff" opacity="0.86" />
+  <rect x="204" y="582" width="770" height="14" rx="7" fill="#6f87ad" opacity="0.7" />
+  <rect x="204" y="614" width="710" height="14" rx="7" fill="#6f87ad" opacity="0.52" />
+  <rect x="204" y="646" width="620" height="14" rx="7" fill="#6f87ad" opacity="0.42" />
+  <rect x="170" y="778" width="340" height="112" rx="24" fill="#111b2f" />
+  <rect x="534" y="778" width="340" height="112" rx="24" fill="#111b2f" />
+  <rect x="898" y="778" width="412" height="112" rx="24" fill="#111b2f" />
+  <text x="170" y="975" fill="#ecf2ff" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="700">Summit Launch</text>
+  <text x="170" y="1020" fill="#9db0cf" font-family="Manrope, Arial, sans-serif" font-size="24">Conversion focused landing page concept</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-labelledby="title desc">
+  <title id="title">Launch step avatar</title>
+  <desc id="desc">A refined avatar with a rocket and checkmark for the launch step.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f2f8ff" />
+      <stop offset="100%" stop-color="#dde9fb" />
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#2f6ef2" />
+      <stop offset="100%" stop-color="#1e5fe0" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="34" fill="url(#bg)" />
+  <circle cx="100" cy="82" r="24" fill="#ff6c2c" opacity="0.16" />
+  <circle cx="280" cy="86" r="18" fill="#25b59f" opacity="0.16" />
+  <circle cx="274" cy="172" r="32" fill="#2f6ef2" opacity="0.14" />
+  <path d="M256 60c18-8 38-8 56 0-3 12-3 24 0 36-18 8-38 8-56 0 3-12 3-24 0-36Z" fill="#ffffff" opacity="0.9" />
+  <path d="M272 70h24M284 64v28" stroke="#25b59f" stroke-width="4" stroke-linecap="round" />
+  <path d="M264 166c18-30 44-42 70-42-3 20-12 40-28 58-14 16-30 24-50 26l8-22c-4-6-6-14 0-20Z" fill="#ff6c2c" />
+  <path d="M282 158l16 16" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
+  <path d="M292 150l18 18" stroke="#ffffff" stroke-width="5" stroke-linecap="round" />
+  <circle cx="180" cy="112" r="46" fill="#f2c7a5" />
+  <path d="M140 110c8-31 26-48 40-48s32 17 40 48c-14-8-28-11-40-11s-26 3-40 11Z" fill="#ff6c2c" />
+  <circle cx="162" cy="116" r="5" fill="#1f2b46" />
+  <circle cx="198" cy="116" r="5" fill="#1f2b46" />
+  <path d="M166 138c7 6 12 6 20 0" fill="none" stroke="#7d4f3b" stroke-width="6" stroke-linecap="round" />
+  <rect x="146" y="160" width="68" height="56" rx="22" fill="url(#shirt)" />
+  <path d="M142 218c10-24 24-36 38-36h4c14 0 28 12 38 36" fill="#132238" />
+  <circle cx="282" cy="78" r="18" fill="#25b59f" />
+  <path d="M276 78h12M282 72v12" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+</svg>
